@@ -25,7 +25,7 @@ def start_video_server():
         conn, addr = server.accept()
         print(f"Video connection from {addr}")
         with mss.mss() as sct:
-
+         #
             monitor = sct.monitors[1]
             try:
                 while True:
